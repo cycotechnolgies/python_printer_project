@@ -17,7 +17,7 @@ A simple Python project to print **"Hello World"** on a **physical printer** usi
 ## Requirements
 
 * **Windows 10/11**
-* **Python 3.6+**
+* **Python 3.1+**
 * **pywin32** library
 
 ---
