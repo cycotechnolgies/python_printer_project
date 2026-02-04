@@ -1,0 +1,39 @@
+2026-02-04 09:56:43,185 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 09:56:50,160 - INFO - Print job completed successfully
+2026-02-04 10:03:00,477 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:03:00,477 - INFO - Applying custom page size: 100mm x 50mm
+2026-02-04 10:03:00,488 - ERROR - Print job failed
+Traceback (most recent call last):
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 62, in print_hello_world
+    set_custom_page_size(
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 17, in set_custom_page_size
+    win32print.DM_PAPERSIZE |
+    ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'win32print' has no attribute 'DM_PAPERSIZE'
+2026-02-04 10:04:57,045 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:04:57,045 - INFO - Applying custom page size: 100mm x 50mm
+2026-02-04 10:04:57,059 - ERROR - Print job failed
+Traceback (most recent call last):
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 70, in print_hello_world
+    set_custom_page_size(
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 46, in set_custom_page_size
+    win32print.SetPrinter(handle, 2, printer_info, 0)
+pywintypes.error: (5, 'SetPrinter', 'Access is denied.')
+2026-02-04 10:06:29,696 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:06:29,696 - INFO - Applying custom page size: 100mm x 50mm
+2026-02-04 10:06:29,700 - ERROR - Print job failed
+Traceback (most recent call last):
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 70, in print_hello_world
+    set_custom_page_size(
+  File "C:\Users\CYCO TECHNOLOGIES\Desktop\CTECOM\PROJECTS\python_printer_project\print_hello.py", line 46, in set_custom_page_size
+    win32print.SetPrinter(handle, 2, printer_info, 0)
+pywintypes.error: (5, 'SetPrinter', 'Access is denied.')
+2026-02-04 10:08:54,631 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:08:54,631 - INFO - Using page size: A4 Portrait
+2026-02-04 10:09:01,283 - INFO - Print job completed successfully
+2026-02-04 10:10:20,990 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:10:20,990 - INFO - Using page size: A4 Portrait
+2026-02-04 10:10:26,594 - INFO - Print job completed successfully
+2026-02-04 10:21:14,688 - INFO - Using printer: Microsoft Print to PDF
+2026-02-04 10:21:14,688 - INFO - Using page size: A4 Portrait
+2026-02-04 10:21:20,537 - INFO - Print job completed successfully
